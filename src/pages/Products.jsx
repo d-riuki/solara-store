@@ -1,5 +1,5 @@
 import { useContext, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import ProductContext from "../context/ProductContext";
 import ProductList from "../components/ProductList";
 import SearchBar from "../components/SearchBar";
@@ -9,7 +9,17 @@ function Products() {
     useContext(ProductContext);
 
   const [search, setSearch] = useState("");
-  const [category, setCategory] = useState("All");
+  const [searchParams, setSearchParams] = useSearchParams();
+
+const category = searchParams.get("category") || "All";
+
+function setCategory(value) {
+  if (value === "All") {
+    setSearchParams({});
+  } else {
+    setSearchParams({ category: value });
+  }
+}
 
   const categories = [
     ...new Set(products.map((product) => product.category)),
