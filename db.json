@@ -1,0 +1,104 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Solara",
+      "tagline": "Powering a brighter tomorrow",
+      "description": "Reliable and affordable solar energy solutions for homes and businesses across Kenya.",
+      "location": "Nairobi, Kenya",
+      "currency": "KES"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "100W Solar Flood Light",
+      "category": "Solar Lights",
+      "description": "Outdoor solar-powered LED flood light suitable for gardens and security lighting.",
+      "price": 4500,
+      "stock": 25,
+      "image": "/images/solar-flood-light.webp"
+    },
+    {
+      "id": 2,
+      "name": "200W Solar Street Light",
+      "category": "Solar Lights",
+      "description": "Solar-powered street light designed for outdoor spaces and driveways.",
+      "price": 8500,
+      "stock": 15,
+      "image": "/images/solar-street-light.webp"
+    },
+    {
+      "id": 3,
+      "name": "Solar Garden Light",
+      "category": "Solar Lights",
+      "description": "Decorative solar lighting for gardens and walkways.",
+      "price": 1500,
+      "stock": 40,
+      "image": "/images/solar-garden-light.webp"
+    },
+    {
+      "id": 4,
+      "name": "500Wh Portable Power Station",
+      "category": "Solar Generators",
+      "description": "Portable backup power for small electronics and outdoor activities.",
+      "price": 45000,
+      "stock": 8,
+      "image": "/images/portable-power-station.webp"
+    },
+    {
+      "id": 5,
+      "name": "1000Wh Solar Generator",
+      "category": "Solar Generators",
+      "description": "Portable energy storage for home backup and off-grid use.",
+      "price": 85000,
+      "stock": 5,
+      "image": "/images/solar-generator.webp"
+    },
+    {
+      "id": 6,
+      "name": "200W Monocrystalline Panel",
+      "category": "Solar Panels",
+      "description": "Monocrystalline solar panel suitable for small solar installations.",
+      "price": 12000,
+      "stock": 20,
+      "image": "/images/200w-solar-panel.webp"
+    },
+    {
+      "id": 7,
+      "name": "550W Monocrystalline Panel",
+      "category": "Solar Panels",
+      "description": "Solar panel designed for residential and commercial installations.",
+      "price": 22000,
+      "stock": 12,
+      "image": "/images/550w-solar-panel.webp"
+    },
+    {
+      "id": 8,
+      "name": "3kVA Hybrid Inverter",
+      "category": "Inverters",
+      "description": "Hybrid inverter for managing solar energy and backup power.",
+      "price": 38000,
+      "stock": 10,
+      "image": "/images/hybrid-inverter.webp"
+    },
+    {
+      "id": 9,
+      "name": "100Ah Lithium Battery",
+      "category": "Solar Batteries",
+      "description": "Rechargeable lithium battery for solar energy storage.",
+      "price": 45000,
+      "stock": 8,
+      "image": "/images/lithium-battery.webp"
+    },
+    {
+      "id": 10,
+      "name": "MPPT Charge Controller",
+      "category": "Accessories",
+      "description": "Charge controller for managing solar panel charging and battery storage.",
+      "price": 7500,
+      "stock": 18,
+      "image": "/images/charge-controller.webp"
+    }
+  ]
+}
