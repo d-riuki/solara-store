@@ -4,6 +4,10 @@ Solara is a React-based single-page application built to manage solar products. 
 
 The application allows an administrator to view, search, add, update and delete products while keeping inventory information stored in a simulated backend.
 
+## Live Demo
+
+[View Solara on Vercel](https://solara-store-gold.vercel.app)
+
 ## Features
 
 - Homepage displaying store information and inventory statistics.
@@ -64,23 +68,23 @@ Both servers need to be running for the application to work fully.
 
 ## Application Routes
 
-| Route | Description |
-| --- | --- |
-| / | Homepage |
-| /products | Product inventory |
-| /products/new | Add a new product |
+| Route              | Description              |
+| ------------------ | ------------------------ |
+| /                  | Homepage                 |
+| /products          | Product inventory        |
+| /products/new      | Add a new product        |
 | /products/:id/edit | Edit an existing product |
-| * | Page not found |
+| \*                 | Page not found           |
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| GET | /store_info | Fetch store information |
-| GET | /products | Fetch all products |
-| POST | /products | Add a product |
-| PATCH | /products/:id | Update a product |
-| DELETE | /products/:id | Delete a product |
+| Method | Endpoint      | Description             |
+| ------ | ------------- | ----------------------- |
+| GET    | /store_info   | Fetch store information |
+| GET    | /products     | Fetch all products      |
+| POST   | /products     | Add a product           |
+| PATCH  | /products/:id | Update a product        |
+| DELETE | /products/:id | Delete a product        |
 
 ## React Hooks and State Management
 
