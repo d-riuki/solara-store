@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
+import { request } from "../api";
 
-const API_URL = "http://localhost:3001/products";
+const API_URL = "/products";
 
 function useProducts() {
   const [products, setProducts] = useState([]);
@@ -11,7 +12,7 @@ function useProducts() {
   useEffect(() => {
     const controller = new AbortController();
 
-    fetch(API_URL, { signal: controller.signal })
+    request(API_URL, { signal: controller.signal })
       .then((response) => {
         if (!response.ok) {
           throw new Error("Failed to fetch products");
@@ -35,7 +36,7 @@ function useProducts() {
 
   // Add a new product
   async function addProduct(product) {
-    const response = await fetch(API_URL, {
+    const response = await request(API_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -59,7 +60,7 @@ function useProducts() {
 
   // Update an existing product
   async function updateProduct(id, changes) {
-    const response = await fetch(`${API_URL}/${id}`, {
+    const response = await request(`${API_URL}/${id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json",
@@ -86,7 +87,7 @@ function useProducts() {
 
   // Delete a product
   async function deleteProduct(id) {
-    const response = await fetch(`${API_URL}/${id}`, {
+    const response = await request(`${API_URL}/${id}`, {
       method: "DELETE",
     });
 

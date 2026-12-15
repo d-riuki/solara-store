@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { request } from "../api";
 
 function useStoreInfo() {
   const [store, setStore] = useState(null);
@@ -8,8 +9,8 @@ function useStoreInfo() {
   useEffect(() => {
     const controller = new AbortController();
 
-    fetch("http://localhost:3001/store_info", {
-      signal: controller.signal,
+    request("/store_info", {
+  signal: controller.signal,
     })
       .then((response) => {
         if (!response.ok) {
